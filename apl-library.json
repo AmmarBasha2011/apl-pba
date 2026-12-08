@@ -1,0 +1,20 @@
+{
+  "name": "pba",
+  "package": "pba",
+  "version": "1.0.0",
+  "title": "مكتبة pba للغة APL",
+  "description": "مكتبة pba للغة APL. كلمات عربية للغة APL تلف حزمة pba.",
+  "entry": "pba_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pba"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pba"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pba"
+}
